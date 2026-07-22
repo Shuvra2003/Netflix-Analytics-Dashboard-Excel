@@ -109,10 +109,7 @@ It enables users to interactively analyze Netflix's content library through dyna
 
 # 📷 Dashboard Preview
 
-```md
-<p align="center">
-  <img src="./Netflix_Dashboard_Preview.jpg" alt="Netflix Dashboard" width="100%">
-</p>
+```![Netflix Dashboard](Netflix_Dashboard_Preview.jpg)
 ```
 
 ---
@@ -123,8 +120,8 @@ It enables users to interactively analyze Netflix's content library through dyna
 📂 Netflix-Analytics-Dashboard-Excel
 │
 ├── 📊 Netflix Analytics Dashboard.xlsx
-├── 🖼️ Netflix_Dashboard_Preview.jpg
 ├── 📄 Netflix_Content_Dataset.csv
+├── 🖼️ Netflix_Dashboard_Preview.jpg
 └── 📘 README.md
 ```
 
