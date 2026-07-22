@@ -110,7 +110,9 @@ It enables users to interactively analyze Netflix's content library through dyna
 # 📷 Dashboard Preview
 
 ```md
-![Netflix Dashboard](./Netflix_Dashboard_Preview.jpg)
+<p align="center">
+  <img src="./Netflix_Dashboard_Preview.jpg" alt="Netflix Dashboard" width="100%">
+</p>
 ```
 
 ---
